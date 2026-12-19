@@ -24,6 +24,10 @@ The cells and segmentation mask are vector illustrations. The architecture and p
 
 > Use `$sci-drawer-en` to draw an encoder–decoder diagram for my “Cell Segmentation” project. The figure will be 150 mm wide in the manuscript. Show me a preview before adding it to the project.
 
+For new figures and full redesigns, Sci-Drawer uses the current materials, conversation, and relevant memories to identify the figure type. It searches for similar figures in CAS Zone 1 journals (broad subject categories) or leading conferences. By default, it shows three original figures with distinct layouts and sources, or fewer if fewer can be verified. Online search requires web access and a way to view the original figures.
+
+You can say “Use A’s layout with C’s colors,” “Show me another set,” or “Choose for me.” Once the style is settled, Sci-Drawer draws editable PowerPoint objects using your methods and data. If you requested a preview, it still waits for your approval before adding the figure to the deck. Local edits, an established style, or an explicit request to draw immediately skip selection.
+
 Sci-Drawer uses SimSun for Chinese text and Times New Roman for English text and numerals. It embeds MathType equations by default. If it cannot find MathType, it asks whether you want to install it. If you skip installation, it uses PowerPoint’s built-in equation editor.
 
 ## Font sizing for Word
