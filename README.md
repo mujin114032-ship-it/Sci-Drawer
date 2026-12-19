@@ -1,5 +1,7 @@
 # Sci-Drawer
 
+**简体中文** · [English](README.en.md)
+
 用 PowerPoint 原生对象绘制论文插图。模块、连线、文字和公式可以分别修改，图表可保留内嵌 Excel 数据。每页一张图，默认保存到 Windows 桌面的 `Sci-Drawer.pptx`，按项目名分节。
 
 ## 绘图示例 · 多尺度注意力分割网络
