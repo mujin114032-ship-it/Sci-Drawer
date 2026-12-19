@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sci-Drawer"
+  short_description: "用 PowerPoint 和 MathType 绘制可逐项编辑的论文插图，按项目分节归档"
+  default_prompt: "使用 $sci-drawer 绘制一张可编辑的论文插图，并添加到对应项目的节中。"

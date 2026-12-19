@@ -1,0 +1,10 @@
+work/
+review-*/
+*.pptx
+*.pptm
+*.docx
+*.xlsx
+__pycache__/
+*.pyc
+.env
+.venv/
