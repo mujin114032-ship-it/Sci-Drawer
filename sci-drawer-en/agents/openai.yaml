@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sci-Drawer (English)"
+  short_description: "Draw editable scientific figures in PowerPoint with MathType"
+  default_prompt: "Use $sci-drawer-en to draw an editable scientific figure and add it to the matching project section in my PowerPoint deck."

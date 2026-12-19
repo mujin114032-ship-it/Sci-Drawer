@@ -22,7 +22,7 @@ The cells and segmentation mask are vector illustrations. The architecture and p
 
 ## Example prompt
 
-> Use `$sci-drawer` to draw an encoder–decoder diagram for my “Cell Segmentation” project. The figure will be 150 mm wide in the manuscript. Show me a preview before adding it to the project.
+> Use `$sci-drawer-en` to draw an encoder–decoder diagram for my “Cell Segmentation” project. The figure will be 150 mm wide in the manuscript. Show me a preview before adding it to the project.
 
 Sci-Drawer uses SimSun for Chinese text and Times New Roman for English text and numerals. It embeds MathType equations by default. If it cannot find MathType, it asks whether you want to install it. If you skip installation, it uses PowerPoint’s built-in equation editor.
 
@@ -48,23 +48,23 @@ You’ll need Windows, the desktop version of PowerPoint, and Python 3.9 or late
 | Running the MathType helper | PowerShell (`pwsh`) |
 | Converting MathML to native PowerPoint equations | Office’s `MML2OMML.XSL` stylesheet |
 
-1. Copy the [sci-drawer](sci-drawer/) folder into your Codex skills directory. The default destination is `~/.codex/skills/sci-drawer`.
-2. Start a new Codex conversation and invoke `$sci-drawer`.
+1. Copy the [sci-drawer-en](sci-drawer-en/) folder into your Codex skills directory. The default destination is `~/.codex/skills/sci-drawer-en`.
+2. Start a new Codex conversation and invoke `$sci-drawer-en`.
 
-See the [skill instructions](sci-drawer/SKILL.md) for the full workflow.
+See the [English skill instructions](sci-drawer-en/SKILL.md) for the full workflow. For Chinese instructions and prompts, choose the [Chinese edition](sci-drawer/) and invoke `$sci-drawer`. Each folder includes its own scripts, so you only need one edition.
 
 ## Inspect the deck and preview changes
 
 From the repository root, run the following command to inspect the deck and calculate the font size using Word. If the deck does not exist yet, the command uses the default slide dimensions without creating a file.
 
 ```powershell
-python -B -X utf8 sci-drawer/scripts/figures.py
+python -B -X utf8 sci-drawer-en/scripts/figures.py
 ```
 
 To set a 150 mm figure width or work without Word, run:
 
 ```powershell
-python -B -X utf8 sci-drawer/scripts/figures.py --word-mm 150
+python -B -X utf8 sci-drawer-en/scripts/figures.py --word-mm 150
 ```
 
 When adding a slide, the script creates a preview copy by default. It updates the destination deck only when you pass `--commit`. Keep `review-*` folders out of public repositories. They may contain previous versions of your deck, drafts, and previews.

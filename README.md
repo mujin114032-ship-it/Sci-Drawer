@@ -33,6 +33,7 @@
 - Windows、桌面版 PowerPoint、Python 3.9 或更新版本，Python 依赖为 pywin32 和 lxml。
 - 自动测量使用桌面版 Word。编辑图表数据使用 Excel。MathType 对象需要本机 MathType 和匹配位数的 MathPage.wll。PowerShell 脚本可在 pwsh 中运行。原生公式转换使用 Office 的 MML2OMML.XSL。
 - 将 [sci-drawer](sci-drawer/) 目录放入 Codex 技能目录，默认路径为 `~/.codex/skills/sci-drawer`。在新会话中使用 `$sci-drawer`。详见 [技能说明](sci-drawer/SKILL.md)。
+- 如需英文版，复制 [sci-drawer-en](sci-drawer-en/) 文件夹并使用 `$sci-drawer-en` 调用。两个版本都包含完整脚本，任选一个即可。
 
 ## 文件与预览
 
